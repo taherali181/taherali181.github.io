@@ -2,6 +2,8 @@
 
 A custom-built, responsive portfolio for [Taher Ali](https://github.com/taherali181). The site is a dependency-free static build designed for fast loading and simple deployment to GitHub Pages.
 
+**Live site:** [taherali181.github.io](https://taherali181.github.io/)
+
 ## Local preview
 
 ```bash
