@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#0b0c0b"/>
+  <g fill="#eeeade" font-family="Arial, sans-serif">
+    <text x="64" y="84" font-size="20" letter-spacing="4">TAHER ALI / SOFTWARE ENGINEER</text>
+    <text x="54" y="390" font-size="240" font-weight="800" letter-spacing="-20">TAHER</text>
+    <text x="64" y="530" font-size="54" font-weight="700">Complex systems. Clear products.</text>
+  </g>
+  <circle cx="1088" cy="78" r="28" fill="#e7ff43"/>
+  <path d="M900 570h240" stroke="#ff6242" stroke-width="18"/>
+</svg>

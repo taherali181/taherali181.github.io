@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0b0c0b" />
+    <meta
+      name="description"
+      content="Taher Ali is a software engineer building reliable systems and thoughtful digital products."
+    />
+    <meta property="og:title" content="Taher Ali — Software Engineer" />
+    <meta
+      property="og:description"
+      content="Reliable systems. Thoughtful interfaces. Software built to make complexity feel simple."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="assets/social-card.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Taher Ali — Software Engineer" />
+    <meta name="twitter:description" content="Reliable systems. Thoughtful interfaces. Software built to make complexity feel simple." />
+    <meta name="twitter:image" content="assets/social-card.png" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@300;400;500&family=Manrope:wght@400;500;600;700&family=Syne:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <title>Taher Ali — Software Engineer</title>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <div class="boot-screen" aria-hidden="true">
+      <div class="boot-mark">TA<span>®</span></div>
+      <div class="boot-line"><i></i></div>
+      <p>Assembling the signal</p>
+    </div>
+
+    <div class="noise" aria-hidden="true"></div>
+    <div class="cursor-dot" aria-hidden="true"></div>
+    <div class="cursor-ring" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <a class="brand magnetic" href="#top" aria-label="Taher Ali, home">
+        <span class="brand-mark">TA</span>
+        <span class="brand-copy">Taher Ali<br /><em>Software engineer</em></span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="#work">Work <sup>03</sup></a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="mobile-nav">
+        <span>Menu</span><i></i><i></i>
+      </button>
+    </header>
+
+    <div class="mobile-nav" id="mobile-nav" aria-hidden="true">
+      <nav aria-label="Mobile navigation">
+        <a href="#work"><span>01</span>Work</a>
+        <a href="#about"><span>02</span>About</a>
+        <a href="#contact"><span>03</span>Contact</a>
+      </nav>
+      <p>Designing systems that hold up<br />and interfaces that make sense.</p>
+    </div>
+
+    <main id="main">
+      <section class="hero" id="top">
+        <canvas id="signal-field" aria-hidden="true"></canvas>
+        <div class="hero-kicker reveal">
+          <span class="status-dot"></span>
+          <span>Software engineer / systems + product</span>
+          <span class="kicker-index">REMOTE / 2026</span>
+        </div>
+
+        <div class="hero-title" aria-label="Taher Ali">
+          <div class="title-line line-one">
+            <span class="title-word reveal-word">TAHER</span>
+            <span class="title-note reveal">ENGINEERING</span>
+          </div>
+          <div class="title-line line-two">
+            <span class="title-note reveal">WITH INTENT</span>
+            <span class="title-word outline reveal-word">ALI</span>
+          </div>
+        </div>
+
+        <div class="hero-bottom reveal">
+          <p class="hero-statement">
+            I turn difficult systems into<br />
+            <span>clear, useful products.</span>
+          </p>
+          <a class="round-link magnetic" href="#work" aria-label="Explore selected work">
+            <span>Explore<br />the work</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 4v15M6 13l6 6 6-6" />
+            </svg>
+          </a>
+          <p class="hero-meta">BACKEND SYSTEMS · AI PRODUCTS<br />INTERACTION DESIGN · WEB</p>
+        </div>
+      </section>
+
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee-track">
+          <span>RELIABLE SYSTEMS</span><b>✦</b><span>THOUGHTFUL INTERFACES</span><b>✦</b>
+          <span>RELIABLE SYSTEMS</span><b>✦</b><span>THOUGHTFUL INTERFACES</span><b>✦</b>
+        </div>
+      </div>
+
+      <section class="work section-pad" id="work">
+        <div class="section-heading reveal">
+          <div><span class="eyebrow">01 / SELECTED WORK</span></div>
+          <h2>Built for the<br /><em>real world.</em></h2>
+          <p>Three explorations of one question: how do you make complex machinery feel direct, calm, and human?</p>
+        </div>
+
+        <div class="projects">
+          <article class="project project-restock reveal">
+            <a href="https://github.com/taherali181/restock" target="_blank" rel="noreferrer" aria-label="View Restock on GitHub">
+              <div class="project-visual visual-restock">
+                <div class="visual-topline">
+                  <span>RESTOCK / OPERATIONS</span>
+                  <span class="live-label"><i></i> LIVE MODEL</span>
+                </div>
+                <div class="stock-shell">
+                  <div class="stock-sidebar">
+                    <span class="mini-logo">R/</span>
+                    <i class="active"></i><i></i><i></i><i></i>
+                  </div>
+                  <div class="stock-main">
+                    <div class="stock-title"><small>DEMAND SIGNAL / 30D</small><strong>Forecast cockpit</strong></div>
+                    <div class="chart" aria-hidden="true">
+                      <svg viewBox="0 0 600 220" preserveAspectRatio="none">
+                        <path class="grid-line" d="M0 40H600M0 100H600M0 160H600" />
+                        <path class="area" d="M0 185 C55 172 70 110 120 129 S190 187 240 130 S300 46 355 88 S420 167 470 103 S535 40 600 56 V220 H0Z" />
+                        <path class="chart-line" d="M0 185 C55 172 70 110 120 129 S190 187 240 130 S300 46 355 88 S420 167 470 103 S535 40 600 56" />
+                      </svg>
+                    </div>
+                    <div class="stock-stats">
+                      <div><small>MODEL</small><strong>Random Forest</strong></div>
+                      <div><small>ACCURACY</small><strong>97.8%</strong></div>
+                      <div><small>NEXT ACTION</small><strong>Reorder 68 units</strong></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="project-copy">
+                <div>
+                  <span class="project-number">01</span>
+                  <h3>Restock</h3>
+                </div>
+                <p>An AI-first inventory operating system that turns forecasting, procurement, and warehouse operations into one fluid workspace.</p>
+                <span class="arrow-link">View project <b>↗</b></span>
+              </div>
+            </a>
+          </article>
+
+          <div class="project-pair">
+            <article class="project project-hookmesh reveal">
+              <a href="https://github.com/taherali181/hookmesh" target="_blank" rel="noreferrer" aria-label="View HookMesh on GitHub">
+                <div class="project-visual visual-hookmesh">
+                  <div class="mesh-label"><span>EVENT RELAY / GO</span><span>AT-LEAST-ONCE</span></div>
+                  <div class="mesh-stage" aria-hidden="true">
+                    <svg viewBox="0 0 600 390">
+                      <g class="mesh-paths">
+                        <path d="M52 192 C156 192 165 72 274 72 S398 153 548 71" />
+                        <path d="M52 192 C166 192 180 192 274 192 S412 192 548 192" />
+                        <path d="M52 192 C154 192 164 314 274 314 S403 232 548 314" />
+                      </g>
+                      <g class="mesh-nodes">
+                        <circle cx="52" cy="192" r="18" /><circle cx="274" cy="72" r="14" />
+                        <circle cx="274" cy="192" r="14" /><circle cx="274" cy="314" r="14" />
+                        <circle cx="548" cy="71" r="18" /><circle cx="548" cy="192" r="18" /><circle cx="548" cy="314" r="18" />
+                      </g>
+                      <g class="packets"><circle cx="52" cy="192" r="5" /><circle cx="52" cy="192" r="5" /><circle cx="52" cy="192" r="5" /></g>
+                    </svg>
+                    <div class="mesh-pulse">99.99<small>%</small><span>DELIVERY SIGNAL</span></div>
+                  </div>
+                </div>
+                <div class="project-copy compact">
+                  <div><span class="project-number">02</span><h3>HookMesh</h3></div>
+                  <p>A high-throughput distributed webhook engine with secure delivery, smart retries, and deep observability.</p>
+                  <span class="arrow-link">View project <b>↗</b></span>
+                </div>
+              </a>
+            </article>
+
+            <article class="project project-palimnote reveal">
+              <a href="https://hyderhusainarastu.com/palimnote/" target="_blank" rel="noreferrer" aria-label="Visit Palimnote live site">
+                <div class="project-visual visual-palimnote">
+                  <div class="palimnote-page">
+                    <div class="paper-meta">THE INTERPRETIVE LAYER / 04</div>
+                    <p><span>Reading is never simply retrieval.</span> Every text arrives with a constellation of contexts, claims, and voices waiting to be made visible.</p>
+                    <div class="annotation"><i></i><strong>03</strong><span>Evidence linked<br />across sources</span></div>
+                    <div class="margin-note">PALIMNOTE<br />CRITICAL READER</div>
+                  </div>
+                </div>
+                <div class="project-copy compact">
+                  <div><span class="project-number">03</span><h3>Palimnote</h3></div>
+                  <p>An AI-assisted scholarly reader for connecting citations, context, annotations, and personal reading roadmaps.</p>
+                  <span class="arrow-link">Visit live site <b>↗</b></span>
+                </div>
+              </a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="about section-pad" id="about">
+        <div class="about-grid">
+          <div class="about-index reveal">
+            <span class="eyebrow">02 / POINT OF VIEW</span>
+            <div class="coordinates">
+              <span>SYSTEMS / 01</span>
+              <span>INTERFACES / 02</span>
+            </div>
+          </div>
+
+          <div class="about-copy">
+            <h2 class="reveal">Software should earn<br />its <em>complexity.</em></h2>
+            <div class="about-body reveal">
+              <p>I’m Taher, a software engineer drawn to demanding problems: distributed infrastructure, intelligent workflows, and interfaces for dense information.</p>
+              <p>My work moves from system architecture to the last interaction detail. The aim is always the same—build something reliable underneath and remarkably clear on top.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="principles">
+          <article class="principle reveal">
+            <span>01</span>
+            <h3>Systems thinking</h3>
+            <p>Reliability, security, data integrity, and observability are product features—not implementation trivia.</p>
+            <div class="principle-mark">⌁</div>
+          </article>
+          <article class="principle reveal">
+            <span>02</span>
+            <h3>Useful intelligence</h3>
+            <p>AI belongs inside real workflows, with the context and controls people need to trust the output.</p>
+            <div class="principle-mark">✳</div>
+          </article>
+          <article class="principle reveal">
+            <span>03</span>
+            <h3>Clarity by design</h3>
+            <p>The best interface turns a complicated system into an understandable sequence of good decisions.</p>
+            <div class="principle-mark">◉</div>
+          </article>
+        </div>
+      </section>
+
+      <section class="capabilities" aria-label="Capabilities">
+        <div class="capability-line"><span>GO</span><i></i><span>PYTHON</span><i></i><span>TYPESCRIPT</span><i></i><span>REACT</span></div>
+        <div class="capability-line reverse"><span>DISTRIBUTED SYSTEMS</span><i></i><span>AI WORKFLOWS</span><i></i><span>PRODUCT ENGINEERING</span></div>
+      </section>
+
+      <section class="contact section-pad" id="contact">
+        <div class="contact-top reveal">
+          <span class="eyebrow">03 / START A CONVERSATION</span>
+          <p>Have a difficult problem<br />worth making simple?</p>
+        </div>
+        <a class="contact-link reveal magnetic" href="mailto:taherali18103@gmail.com">
+          <span>LET’S BUILD</span>
+          <svg viewBox="0 0 100 100" aria-hidden="true"><path d="M20 80 80 20M34 20h46v46" /></svg>
+        </a>
+        <div class="contact-footer reveal">
+          <p>For engineering, collaborations,<br />and ambitious products.</p>
+          <div class="footer-links">
+            <a href="https://github.com/taherali181" target="_blank" rel="noreferrer">GitHub ↗</a>
+            <a href="mailto:taherali18103@gmail.com">Email ↗</a>
+          </div>
+          <div class="footer-meta">
+            <span>© <span id="year">2026</span> TAHER ALI</span>
+            <a href="#top">BACK TO TOP ↑</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
